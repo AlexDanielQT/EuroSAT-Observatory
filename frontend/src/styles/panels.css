@@ -1,0 +1,208 @@
+.panel {
+  min-width: 0;
+  padding: var(--pad);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+.panel-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-bottom: 1rem;
+}
+
+.panel-title p, .lab-results > p {
+  font-size: .875rem;
+  margin-top: .375rem;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  align-items: center;
+  gap: 3%;
+  margin-bottom: .875rem;
+}
+
+.hero-copy h1 {
+  margin-block: .875rem 1rem;
+  font-size: clamp(2.375rem, 3.9vw, 3.625rem);
+  line-height: 1.06;
+  letter-spacing: -.055em;
+}
+
+.hero-copy em {
+  display: block;
+  color: var(--accent);
+  font-style: normal;
+}
+
+.hero-copy p {
+  font-size: 1rem;
+  max-width: 30rem;
+}
+
+.hero-actions { margin-top: 1.5rem; }
+
+.sample-strip {
+  position: relative;
+  padding: clamp(1.375rem, 2.3vw, 2rem);
+  padding-bottom: 1rem;
+  --grid: color-mix(in srgb, var(--control) 16%, transparent);
+  background-image:
+    linear-gradient(to right, var(--grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
+  background-size: 1.375rem 1.375rem;
+  background-position: center;
+}
+
+.sample-strip figcaption {
+  margin-top: 1.25rem;
+  color: var(--muted);
+  font: 500 .75rem/1.4 var(--mono);
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+
+.sample-strip figcaption span {
+  background: var(--bg);
+  box-shadow: 0 0 0 4px var(--bg);
+}
+
+.mosaic {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: .25rem;
+}
+
+.mosaic::before, .mosaic::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  inset: -.625rem;
+  border-block: 2px solid var(--accent);
+  border-inline: 2px solid var(--accent);
+  --mask: linear-gradient(#000, #000);
+  mask:
+    var(--mask) left top, var(--mask) right top,
+    var(--mask) left bottom, var(--mask) right bottom;
+  mask-size: .875rem .875rem;
+  mask-repeat: no-repeat;
+}
+
+.mosaic::after {
+  inset: 50% -.875rem auto;
+  height: 0;
+  border: 0;
+  border-top: 1px solid var(--accent);
+  mask-size: .625rem 1px;
+}
+
+.mosaic img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1.3fr 4fr;
+  align-items: center;
+  padding-block: 1.25rem;
+}
+
+.stats h2 { font-size: 1rem; }
+.stats p { margin-top: .375rem; font-size: .8125rem; }
+.stats dl { display: grid; grid-template-columns: repeat(4, 1fr); }
+
+.stats dl > div {
+  padding-left: clamp(.75rem, 2.6vw, 2.5rem);
+  border-left: 1px solid var(--border);
+}
+
+.stats dt { font-size: .875rem; color: var(--muted); }
+
+.stats dd {
+  margin-top: .25rem;
+  font-size: clamp(1.5rem, 2.2vw, 2rem);
+  line-height: 1.2;
+  font-weight: 720;
+  letter-spacing: -.04em;
+}
+
+.stats dl > :nth-child(-n+2) dd { color: var(--accent); }
+
+.analysis-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2.2fr) minmax(19rem, 1fr);
+  gap: var(--gap);
+}
+
+.analysis-grid > :only-child { grid-column: 1 / -1; }
+.deployment svg { color: var(--accent); }
+
+.deployment .model-name {
+  display: flex;
+  gap: .625rem;
+  align-items: center;
+  margin-top: 1.25rem;
+  color: var(--text);
+  font-weight: 750;
+  font-size: 1.625rem;
+  letter-spacing: -.04em;
+}
+
+.deployment .model-name span {
+  color: var(--accent);
+  background: var(--soft);
+  font: 600 .875rem/1 var(--mono);
+  border-radius: .375rem;
+  padding: .375rem .5625rem;
+}
+
+.deployment p { font-size: .875rem; }
+
+.model-specs {
+  margin-top: 1.25rem;
+  font-size: .875rem;
+}
+
+.model-specs div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .375rem;
+  justify-content: space-between;
+  padding-block: .75rem;
+  border-top: 1px solid var(--border);
+}
+
+.model-specs dt, .identifiers dt { color: var(--muted); }
+.model-specs dd { font-weight: 700; }
+
+.deployment summary {
+  color: var(--accent);
+  border-top: 1px solid var(--border);
+  font-size: .875rem;
+  font-weight: 700;
+  padding-top: 1rem;
+  min-height: 2.75rem;
+}
+
+.identifiers {
+  display: grid;
+  gap: .75rem;
+  margin-top: .75rem;
+  font-size: .8125rem;
+}
+
+.identifiers dd {
+  font-family: var(--mono);
+  overflow-wrap: anywhere;
+  user-select: all;
+}

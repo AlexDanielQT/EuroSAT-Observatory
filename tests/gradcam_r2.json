@@ -1,0 +1,95 @@
+{
+  "source": "EuroSAT-Observatory/v2.0.0/R2-seed-2/gradcam",
+  "checkpoint_sha256": "de57603be0e296918482ca504267e6cedc5d09da63b91a14da2dab442af4ad68",
+  "python": "3.14.11",
+  "system": "Windows",
+  "machine": "AMD64",
+  "torch": "2.15.0+cpu",
+  "pillow": "13.0.0",
+  "numpy": "2.5.5",
+  "threads": 4,
+  "device": "cpu",
+  "examples": [
+    {
+      "file": "ejemplos/AnnualCrop.jpg",
+      "target_id": 0,
+      "input_sha256": "879cab53c56657f255952ec7cb708784c1c85a19a48274e9bb0bf0f5b33b5dc1",
+      "pixel_sha256": "5b460d8475f8720f4835cb9d1159eb992d7b17b15d31be01b855ac20190f2435",
+      "png_sha256": "a7de993be3f8ec35d946f4054b3540757efbb9903969e2bfd644037c3151d24f",
+      "map_sha256": "99f35f1493060e3bcc578543e4f99bb3316e1c99a758882cabdf39a4c0a992d0"
+    },
+    {
+      "file": "ejemplos/Forest.jpg",
+      "target_id": 1,
+      "input_sha256": "c4a4280301eee9a09c46cf8fb0ddbb5a81547c6d4de1477a10cd7cd57bed5382",
+      "pixel_sha256": "688e5d33c74cd742a6bb5018071abeb9f96573ba8eff3b3655488b996519c785",
+      "png_sha256": "b1dea22f201c9c2314d5da29d9915ccb58378a5bad34ab2ff59dbbae6be0ad33",
+      "map_sha256": "d0b5305c7443c43ee00158e47e9aad50fcad78381c28d69f46a416fdeee4694d"
+    },
+    {
+      "file": "ejemplos/HerbaceousVegetation.jpg",
+      "target_id": 2,
+      "input_sha256": "449f6944e81bba2ce96cbaeab85a139ca4e1b2a62c6b141357b67c4b75e34e76",
+      "pixel_sha256": "8b4b6b677842b45c0f17ef4ccded14f903d04e3e0b25a94248d07d2450448dae",
+      "png_sha256": "1df75b46494b43e08ab1063bde519fb05a6dd25b25203bd9d70a521112476bc3",
+      "map_sha256": "79eaebc25d7f892ee777bf2e746ef9fd4f7268f486833da748ee020809b89027"
+    },
+    {
+      "file": "ejemplos/Highway.jpg",
+      "target_id": 3,
+      "input_sha256": "de0c7e18cafd5f1edb52445138a723405df79fd5d9965b3db6e4cbb954fbeff1",
+      "pixel_sha256": "2434be5e0bdf547c8c865dfddffc77c000ad179beb7cc6a02384cc3f623638e5",
+      "png_sha256": "a4e97e6157a882be50a3809de9b2af2a98c0de37248d437c0cc9eee702596409",
+      "map_sha256": "5ea04f3e86563dff1c1568750e30b1d544de7e3c46d74a271906256bf9a5b08a"
+    },
+    {
+      "file": "ejemplos/Industrial.jpg",
+      "target_id": 4,
+      "input_sha256": "5711c470eb6981a38b87802704b46e314de0c4cbb040c0ade55e488a60eb658e",
+      "pixel_sha256": "b2f714d5381d23ed49aef3e4fca4527e73836904e5800deef755aafc01e6f0e5",
+      "png_sha256": "4475910a6b661ee9b4b1394bef638bf1512268afc564c643313e4e98fd1331f1",
+      "map_sha256": "bfd0163ac8fe9a5ee6e132324975a057add4a76024c6634b5aa7318b3fee064d"
+    },
+    {
+      "file": "ejemplos/Pasture.jpg",
+      "target_id": 5,
+      "input_sha256": "488e5d04414ccabfa27e7264d171a0e9d7a473a3302cc23deda270bdd4be1445",
+      "pixel_sha256": "b6aaae11e83d4067e8bacf2dd6110e693371bb1ab08c89972a77bcf6156d47cf",
+      "png_sha256": "9b73484c86a842715ac06d01a5e51fc9bb5cbfbde67869d6da42ee125589d991",
+      "map_sha256": "66416bf2e732f0d7558371ca39f7d7b9ca6cfd9f05f74239cebd2b8715c342d7"
+    },
+    {
+      "file": "ejemplos/PermanentCrop.jpg",
+      "target_id": 6,
+      "input_sha256": "86ab6029b5afeca72d6848092d6c464624f73e29a7e402d7c4ed8943c1424a57",
+      "pixel_sha256": "427ab75a43b90cf013956256fc564a12b540232a074f38f7b785153a99a05d9a",
+      "png_sha256": "0bb0a08863f2bc56dbd5f71a135e16f61394f786fd550f296f8a0b06aceb0975",
+      "map_sha256": "3a0103010e38c098afc337be5663d190785d6be1c0db5eeaf0e16000ea7d24a3"
+    },
+    {
+      "file": "ejemplos/Residential.jpg",
+      "target_id": 7,
+      "input_sha256": "fe4a3b8c88a166452ac202bfbb4c4a0675463e9df42f318a8e87f47889c159d0",
+      "pixel_sha256": "a65669b989f45698e2b16225b47e0ec05b3a19c61adf3e61ec4cff700e5ec587",
+      "png_sha256": "73776977f4ef8fafc28dade79896fe6028d0011f70f04cf385c5b60d50635dd5",
+      "map_sha256": "13f4de5f7c1c2deb04c5f8448fd71757d53d5c86f98be59c197854028896df17"
+    },
+    {
+      "file": "ejemplos/River.jpg",
+      "target_id": 8,
+      "input_sha256": "e3fe0d12ba8584dc678664f44ee3ae673a57a840e1f09311fbe89ad943378f10",
+      "pixel_sha256": "415282e0adc1704f641fe9ba806d6ac06a9fa94f8b0f8ed48e8caf8f12ed0524",
+      "png_sha256": "5c6c36774fa483c63cb7aec03feba53a2b6fc63f7b4eded64b9e7ef26c724cfa",
+      "map_sha256": "dffb01cf7968df44dc5e09f118467f470017f2c1d06c3b32084575667111c97a"
+    },
+    {
+      "file": "ejemplos/SeaLake.jpg",
+      "target_id": 9,
+      "input_sha256": "6538f8526f92cc928134547c2f259a40556269399e0dad2a7a7b3a97cf078b57",
+      "pixel_sha256": "6f697e1b836a1faddc822499e2d19cc28a786142f8e126dc4ba4b23d06c71aeb",
+      "png_sha256": "0c2727c5898cf33efac7ade0ca80ba3da581703fdb24d2fc00659647efe67921",
+      "map_sha256": "e4519d29f8db23ae7d47d6a7a91882a3ee4bc1a750d92c62dc2453fb918730eb"
+    }
+  ],
+  "archive_sha256": "8cf70e646ce6a2053a1ee1fc6e21812dc4d3d7d1a9856a6569fa04cc2e55a5a2"
+}

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Para citar el software EuroSAT | Observatorio, utiliza esta referencia. Cita el conjunto EuroSAT por separado."
+type: software
+title: "EuroSAT | Observatorio"
+authors:
+  - name: "AlexDanielQT"
+version: "2.0.0"
+date-released: "2026-12-17"
+repository-code: "https://github.com/AlexDanielQT/EuroSAT-Observatory"
+license: MIT
+abstract: "Comparative neural network study for Sentinel-2 land cover classification using EuroSAT, with ResNet18 inference, Grad-CAM and geographic scene analysis."
+keywords:
+  - eurosat
+  - deep-learning
+  - remote-sensing
+  - satellite-imagery
+  - pytorch
+  - resnet18
+  - grad-cam
+  - computer-vision
+  - sentinel-2

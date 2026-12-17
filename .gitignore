@@ -1,0 +1,44 @@
+# Entornos virtuales de Python
+.venv/
+venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+
+# Bases de datos locales
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+
+# Frontend
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Modelos entrenados
+*.pt
+*.pth
+*.onnx
+
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.db
+
+# Capturas del catálogo interno, incluidas las regeneradas en pruebas
+docs/evidencias/fase-04-1/
+
+# Local experimental resources and generated browser captures
+EuroSAT_Recursos_Fase_4_1/
+docs/evidencias/fase-04-2/

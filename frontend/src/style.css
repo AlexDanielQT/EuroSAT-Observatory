@@ -1,0 +1,113 @@
+@import 'tailwindcss';
+@import './styles/layout.css';
+@import './styles/panels.css';
+@import './styles/gallery-tables.css';
+@import './styles/utilities.css';
+@import './styles/classifier.css';
+@import './styles/history.css';
+@import './styles/responsive.css';
+
+@font-face {
+  font-family: 'Manrope Variable';
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+  src: url('@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2') format('woff2');
+}
+
+@theme inline {
+  --font-sans: 'Manrope Variable', system-ui, sans-serif;
+  --font-mono: var(--mono);
+  --color-background: var(--bg);
+  --color-foreground: var(--text);
+  --color-accent: var(--accent);
+  --color-muted: var(--muted);
+  --color-destructive: var(--danger);
+  --color-border: var(--border);
+}
+
+:root {
+  --mono: ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  --radius: 1rem;
+  --pad: clamp(1rem, 2vw, 1.65rem);
+  --gap: clamp(1rem, 1.6vw, 1.25rem);
+  --gutter: clamp(.875rem, 4.5vw, 4.5rem);
+  color-scheme: dark;
+  --bg: #0b1316;
+  --panel: #111e21;
+  --raised: #192b2e;
+  --border: #2a3e42;
+  --control: #637e82;
+  --text: #f0f7f6;
+  --muted: #a6babc;
+  --accent: #58e2ba;
+  --accenttext: #062720;
+  --soft: #143630;
+  --danger: #ffaaa6;
+  --focus: #ffc76e;
+  --chart-validation: #a0b8da;
+  --shadow: 0 4px 12px rgb(0 0 0 / 8%);
+}
+
+html.light {
+  color-scheme: light;
+  --bg: #f4f7f7;
+  --panel: #fff;
+  --raised: #ebf1f2;
+  --border: #cfddde;
+  --control: #748689;
+  --text: #15272b;
+  --muted: #465e63;
+  --accent: #006950;
+  --accenttext: #fff;
+  --soft: #def4ed;
+  --danger: #ac252e;
+  --focus: #1c48ab;
+  --chart-validation: #46618d;
+  --shadow: 0 4px 12px rgb(19 55 60 / 4%);
+}
+
+@layer base {
+  body {
+    color: var(--text);
+    background: var(--bg);
+    font-family: 'Manrope Variable', system-ui, sans-serif;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+  }
+
+  h1, h2, h3 {
+    line-height: 1.2;
+    font-weight: 750;
+    letter-spacing: -.03em;
+    text-wrap: balance;
+  }
+
+  h1 {
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+    letter-spacing: -.045em;
+  }
+
+  h2 { font-size: clamp(1.1rem, 1.5vw, 1.25rem); }
+  h3 { font-size: 1rem; }
+
+  p {
+    font-size: .9375rem;
+    line-height: 1.65;
+    color: var(--muted);
+    text-wrap: pretty;
+  }
+
+  button, summary { cursor: pointer; }
+  button:disabled { cursor: not-allowed; opacity: .58; }
+  svg { flex-shrink: 0; }
+  ::selection { background: var(--accent); color: var(--accenttext); }
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+:is(main, h1)[tabindex="-1"]:focus { outline: none; }

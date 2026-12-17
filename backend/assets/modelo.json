@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "model_id": "R2",
+  "seed": 2,
+  "experiment_id": "22e51e52eb8d107636e7",
+  "run_id": "9b99c89c2c762db0fcaf",
+  "best_epoch": 18,
+  "checkpoint_sha256": "de57603be0e296918482ca504267e6cedc5d09da63b91a14da2dab442af4ad68",
+  "parameters": 11181642,
+  "split_sha256": "82e0102d02bf2a709d85a4595adabb913088945259deb8793a6226f618e918dd",
+  "decision_sha256": "9af3417ab65375ab997b04525cd46c8866bc800df60f0931138d71ebb40c60e4",
+  "evaluation_summary_sha256": "6fc9c61733bbec036b1615c2560531cb6711f7379cdd198abc2cd91a199a7d58",
+  "labels": [
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "SeaLake"
+  ],
+  "labels_es": [
+    "Cultivos anuales",
+    "Bosques",
+    "Vegetación herbácea",
+    "Carreteras",
+    "Zona industrial",
+    "Pastizales",
+    "Cultivos permanentes",
+    "Zona residencial",
+    "Ríos",
+    "Lagos y mares"
+  ],
+  "transform": {
+    "amp_training": true,
+    "normalization": {
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "resize": "bilinear tensor interpolation align_corners=False; RGB [0,1]",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  "inference_precision": "FP32 CPU (demo); evaluación final CUDA AMP",
+  "test_metrics": {
+    "accuracy": 0.9839506172839506,
+    "balanced_accuracy": 0.9827994305495074,
+    "brier_multiclass": 0.02528883167165672,
+    "ece_15": 0.007171481692369015,
+    "f1_macro": 0.9831145638448346,
+    "log_loss": 0.05656906562543935,
+    "mcc": 0.9821462300339323,
+    "precision_macro": 0.9835421938857785,
+    "recall_macro": 0.9827994305495074
+  },
+  "test_n": 4050,
+  "scope": "Parches RGB de 64 × 64; no validado fuera de EuroSAT; puntuaciones softmax sin calibración.",
+  "validation_examples": [
+    {
+      "file": "ejemplos/AnnualCrop.jpg",
+      "class_id": 0,
+      "class_es": "Cultivos anuales",
+      "path": "AnnualCrop/AnnualCrop_1008.jpg",
+      "pixel_sha256": "5b460d8475f8720f4835cb9d1159eb992d7b17b15d31be01b855ac20190f2435"
+    },
+    {
+      "file": "ejemplos/Forest.jpg",
+      "class_id": 1,
+      "class_es": "Bosques",
+      "path": "Forest/Forest_1005.jpg",
+      "pixel_sha256": "688e5d33c74cd742a6bb5018071abeb9f96573ba8eff3b3655488b996519c785"
+    },
+    {
+      "file": "ejemplos/HerbaceousVegetation.jpg",
+      "class_id": 2,
+      "class_es": "Vegetación herbácea",
+      "path": "HerbaceousVegetation/HerbaceousVegetation_1004.jpg",
+      "pixel_sha256": "8b4b6b677842b45c0f17ef4ccded14f903d04e3e0b25a94248d07d2450448dae"
+    },
+    {
+      "file": "ejemplos/Highway.jpg",
+      "class_id": 3,
+      "class_es": "Carreteras",
+      "path": "Highway/Highway_1001.jpg",
+      "pixel_sha256": "2434be5e0bdf547c8c865dfddffc77c000ad179beb7cc6a02384cc3f623638e5"
+    },
+    {
+      "file": "ejemplos/Industrial.jpg",
+      "class_id": 4,
+      "class_es": "Zona industrial",
+      "path": "Industrial/Industrial_1000.jpg",
+      "pixel_sha256": "b2f714d5381d23ed49aef3e4fca4527e73836904e5800deef755aafc01e6f0e5"
+    },
+    {
+      "file": "ejemplos/Pasture.jpg",
+      "class_id": 5,
+      "class_es": "Pastizales",
+      "path": "Pasture/Pasture_1000.jpg",
+      "pixel_sha256": "b6aaae11e83d4067e8bacf2dd6110e693371bb1ab08c89972a77bcf6156d47cf"
+    },
+    {
+      "file": "ejemplos/PermanentCrop.jpg",
+      "class_id": 6,
+      "class_es": "Cultivos permanentes",
+      "path": "PermanentCrop/PermanentCrop_1001.jpg",
+      "pixel_sha256": "427ab75a43b90cf013956256fc564a12b540232a074f38f7b785153a99a05d9a"
+    },
+    {
+      "file": "ejemplos/Residential.jpg",
+      "class_id": 7,
+      "class_es": "Zona residencial",
+      "path": "Residential/Residential_1003.jpg",
+      "pixel_sha256": "a65669b989f45698e2b16225b47e0ec05b3a19c61adf3e61ec4cff700e5ec587"
+    },
+    {
+      "file": "ejemplos/River.jpg",
+      "class_id": 8,
+      "class_es": "Ríos",
+      "path": "River/River_1005.jpg",
+      "pixel_sha256": "415282e0adc1704f641fe9ba806d6ac06a9fa94f8b0f8ed48e8caf8f12ed0524"
+    },
+    {
+      "file": "ejemplos/SeaLake.jpg",
+      "class_id": 9,
+      "class_es": "Lagos y mares",
+      "path": "SeaLake/SeaLake_1005.jpg",
+      "pixel_sha256": "6f697e1b836a1faddc822499e2d19cc28a786142f8e126dc4ba4b23d06c71aeb"
+    }
+  ]
+}

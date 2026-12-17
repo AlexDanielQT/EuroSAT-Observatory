@@ -1,0 +1,184 @@
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--gap);
+}
+
+.gallery-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: .625rem;
+  box-shadow: var(--shadow);
+  text-align: left;
+  transition: border-color .15s, background-color .15s;
+}
+
+.gallery-card:hover, .gallery-card:focus-visible {
+  border-color: var(--accent);
+  background: var(--soft);
+}
+
+.gallery-image {
+  width: 100%;
+  padding: .25rem;
+  border: 1px solid var(--border);
+  background: var(--raised);
+}
+
+.gallery-card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+.gallery-label {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: .5rem;
+  width: 100%;
+  padding: .875rem .375rem .375rem;
+}
+
+.sample-id {
+  font: 500 .75rem/1.25 var(--mono);
+  letter-spacing: .1em;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+.gallery-label strong {
+  font-size: clamp(.9375rem, 1.25vw, 1.125rem);
+  line-height: 1.25;
+  letter-spacing: -.03em;
+}
+
+.gallery-action {
+  display: flex;
+  gap: .375rem;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: .375rem;
+  color: var(--accent);
+  font-size: .8125rem;
+  font-weight: 700;
+}
+
+.mini-chart, .lab-table {
+  width: 100%;
+  text-align: right;
+  font-size: .875rem;
+}
+
+:is(.mini-chart, .lab-table) th { font-weight: 650; }
+:is(.mini-chart, .lab-table) thead { color: var(--muted); }
+:is(.mini-chart, .lab-table) tr > :first-child { text-align: left; }
+:is(.mini-chart, .lab-table) td { font-family: var(--mono); }
+:is(.mini-chart, .lab-table) tr.selected { color: var(--accent); font-weight: 700; }
+
+.mini-chart th, .mini-chart td {
+  padding-block: .325rem;
+  font-size: .8125rem;
+  line-height: 1.4;
+}
+
+.mini-chart thead th {
+  padding: 0 0 .5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.mini-chart tbody tr:first-child > * { padding-top: .75rem; }
+.mini-chart tbody th span, .system-id {
+  display: inline-block;
+  color: var(--muted);
+  font-family: var(--mono);
+  margin-right: .375rem;
+}
+
+.mini-chart .selected th span, .lab-table .selected .system-id { color: var(--accent); }
+
+.mini-chart tr > :first-child { width: 36%; }
+.mini-chart tr > :nth-child(3) { width: 6.625rem; }
+.mini-chart tr > :last-child { width: 5rem; }
+
+.mini-chart td:nth-child(2) {
+  padding-inline: .75rem;
+  background: linear-gradient(var(--raised), var(--raised)) content-box center / 100% .75rem no-repeat;
+}
+
+.mini-chart td i {
+  display: block;
+  height: .3125rem;
+  border-radius: 0 2px 2px 0;
+}
+
+.mini-chart td i + i { margin-top: .125rem; }
+
+.swatch {
+  display: inline-block;
+  width: .75rem;
+  height: .75rem;
+  margin-right: .375rem;
+  vertical-align: -.0625rem;
+  border-radius: 2px;
+}
+
+.swatch.validation, .mini-chart i.validation {
+  background: repeating-linear-gradient(135deg,
+    var(--chart-validation) 0 4px, var(--panel) 4px 5.5px
+  );
+}
+
+.swatch.test, .mini-chart i.test { background: var(--accent); }
+
+.chart-panel { display: flex; flex-direction: column; }
+.chart-legend { font-weight: 650; font-size: .875rem; }
+
+.metric-chart {
+  width: 100%;
+  height: 18rem;
+  margin-top: .5rem;
+}
+
+.chart-tip {
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--control);
+  padding: .75rem;
+  border-radius: .625rem;
+  font-size: .8125rem;
+  max-width: 10.625rem;
+  box-shadow: var(--shadow);
+}
+
+.chart-tip p { font-size: inherit; }
+.chart-tip strong { display: block; margin-bottom: .375rem; }
+
+.lab-table { margin-top: 1rem; }
+
+.lab-table th, .lab-table td {
+  padding: .875rem .625rem;
+  border-top: 1px solid var(--border);
+}
+
+.lab-table thead th {
+  background: var(--raised);
+  font-size: .8125rem;
+}
+
+.lab-table tr.selected { background: var(--soft); }
+
+.lab-table th small {
+  display: block;
+  margin-left: 1.75rem;
+  margin-top: .25rem;
+}
+
+.lab-table td span { display: none; }

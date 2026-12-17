@@ -1,0 +1,118 @@
+.primary, .secondary, .icon-btn, .text-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  min-height: 2.75rem;
+  max-width: 100%;
+  padding: .625rem 1rem;
+  border-radius: .625rem;
+  border: 1px solid transparent;
+  line-height: 1.35;
+  font-size: .875rem;
+  font-weight: 700;
+  text-align: center;
+  transition: background-color .15s, color .15s, border-color .15s;
+}
+
+.primary {
+  background: var(--accent);
+  color: var(--accenttext);
+}
+
+.primary:not(:disabled):hover {
+  background: color-mix(in srgb, var(--accent), var(--text) 15%);
+}
+
+.secondary {
+  background: var(--panel);
+  color: var(--text);
+  border-color: var(--control);
+}
+
+.icon-btn {
+  width: 2.75rem;
+  padding: 0;
+  color: var(--text);
+}
+
+.secondary:not(:disabled):hover, .icon-btn:not(:disabled):hover {
+  background: var(--raised);
+  color: var(--accent);
+}
+
+.secondary:not(:disabled):hover { border-color: var(--accent); }
+
+.secondary.destructive {
+  background: var(--danger);
+  border-color: var(--danger);
+  color: var(--bg);
+}
+
+.secondary.destructive:not(:disabled):hover {
+  background: color-mix(in srgb, var(--danger), var(--text) 12%);
+  border-color: var(--danger);
+  color: var(--bg);
+}
+
+.text-link {
+  color: var(--accent);
+  padding-inline: 0;
+}
+
+.text-link:hover {
+  text-decoration: underline;
+  text-underline-offset: .25rem;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  font: 650 .75rem/1.5 var(--mono);
+  letter-spacing: .12em;
+  color: var(--accent);
+  text-transform: uppercase;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: .8125rem;
+  line-height: 1.55;
+}
+
+.empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: .875rem;
+  min-height: 12rem;
+  text-align: center;
+  color: var(--muted);
+}
+
+.error {
+  background: color-mix(in srgb, var(--danger) 8%, var(--panel));
+  color: var(--danger);
+  font-size: .9375rem;
+  font-weight: 650;
+  border: 1px solid color-mix(in srgb, var(--danger) 70%, var(--border));
+  padding: .875rem 1rem;
+  border-radius: .75rem;
+  overflow-wrap: anywhere;
+}
+
+.spin { animation: spin 1s linear infinite; }
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

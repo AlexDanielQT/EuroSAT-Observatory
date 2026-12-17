@@ -1,0 +1,136 @@
+.cam-target {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  gap: var(--gap);
+  padding: 1rem var(--pad);
+  background: var(--soft);
+  border-radius: .875rem;
+  margin-bottom: var(--gap);
+}
+
+.cam-target strong { display: block; margin-top: .25rem; }
+.cam-target [role="status"] { color: var(--accent); }
+.cam-target label { font-size: .875rem; font-weight: 700; }
+.cam-target select {
+  display: block;
+  width: 100%;
+  min-height: 2.75rem;
+  background: var(--panel);
+  border: 1px solid var(--control);
+  border-radius: .625rem;
+  padding: .5rem;
+  margin-top: .25rem;
+  font-weight: 600;
+}
+.cam-constant {
+  color: var(--text);
+  border-left: 3px solid var(--accent);
+  padding-left: .75rem;
+  margin-bottom: 1rem;
+}
+
+.cam-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(18rem, 1fr);
+  align-items: start;
+  gap: var(--gap);
+  margin-bottom: 1rem;
+}
+
+.cam-display {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: .875rem;
+  padding: clamp(.625rem, 1.6vw, 1.25rem);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  text-align: center;
+}
+
+.cam-modes {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding: .25rem;
+}
+
+.cam-modes button { padding-inline: .125rem; }
+.cam-modes button:focus-visible { outline-offset: -3px; }
+.cam-modes button[aria-pressed="true"]:focus-visible { outline-color: var(--accenttext); }
+
+.cam-pair {
+  display: flex;
+  justify-content: center;
+  gap: clamp(.5rem, 1vw, 1rem);
+  margin-block: auto;
+}
+.cam-pair figure { flex: 1; min-width: 0; max-width: 26rem; }
+.cam-pair figcaption {
+  font-size: .8125rem;
+  font-weight: 700;
+  margin-top: .625rem;
+}
+.cam-crop { overflow: hidden; aspect-ratio: 1; user-select: none; }
+.cam-crop[data-zoomed="true"] { cursor: grab; touch-action: pinch-zoom; }
+.cam-crop[data-zoomed="true"]:active { cursor: grabbing; }
+.cam-crop img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  image-rendering: pixelated;
+  pointer-events: none;
+}
+.cam-tools button[aria-label] { width: 2.75rem; padding: 0; }
+.cam-tools [role="status"] { font-family: var(--mono); min-width: 2rem; }
+
+.cam-info > div + div {
+  margin-top: 1.125rem;
+  border-top: 1px solid var(--border);
+  padding-top: 1.125rem;
+}
+.cam-info label { font-weight: 750; }
+.cam-info strong { color: var(--accent); font-family: var(--mono); }
+.cam-info input {
+  accent-color: var(--accent);
+  width: 100%;
+  height: 2.75rem;
+  cursor: pointer;
+  display: block;
+}
+.cam-info p:not(.muted) { font-size: .875rem; margin-top: .625rem; }
+.cam-info h3 + p { margin-top: .5rem; }
+.cam-scale {
+  height: .875rem;
+  margin-block: .75rem .25rem;
+  border: 1px solid var(--control);
+  border-radius: .5rem;
+  background: linear-gradient(to right in srgb, blue 0%, rgb(50% 0% 50%) 25%,
+    rgb(100% 50% 0%) 50%, yellow 75%, yellow 100%);
+}
+.cam-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .625rem;
+  margin-top: .875rem;
+}
+.cam-downloads button { flex: auto; padding-inline: .625rem; }
+
+@media (max-width: 64rem) {
+  .cam-workspace { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 48rem) {
+  .cam-target { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+  .cam-target label { grid-column: 1 / -1; grid-row: 2; }
+  .cam-target strong { font-size: .875rem; }
+}
+@media (max-width: 40rem) {
+  .cam-modes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cam-modes button { font-size: .8125rem; }
+  .cam-tools button:last-child { padding-inline: .625rem; }
+}
+@media (max-width: 23rem) {
+  .cam-target { grid-template-columns: minmax(0, 1fr); }
+  .cam-target label { grid-row: auto; }
+  .cam-tools button:last-child { width: 100%; }
+}
